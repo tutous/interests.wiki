@@ -10,3 +10,12 @@ concurrency
 * https://github.com/real-logic/aeron[Aeron]
 * https://akka.io[Akka]
 * https://vertx.io[Vertx]
+
+Stream
+
+* https://spark.apache.org[Spark]
+
+Reactive
+
+* http://reactivex.io
+
